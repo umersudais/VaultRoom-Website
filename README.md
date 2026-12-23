@@ -135,14 +135,14 @@ The website includes semantic HTML elements, form labels, keyboard-accessible co
 
 ## Author
 
-**Student Name:** [Insert Student Name]
+**Student Name:** UMER SUDAIS
 
-**Student ID:** [Insert Student ID]
+**Student ID:** 424388
 
 **Module:** Web Technologies
 
 **Assessment:** Assessment 2 – The Vaultroom: Room Finder
 
-**GitHub Repository:** [Insert Repository URL]
+**GitHub Repository:** https://github.com/umersudais/VaultRoom-Website
 
-**Live Website:** [Insert Live Website URL]
+**Live Website:** (https://umersudais.github.io/VaultRoom-Website/)
