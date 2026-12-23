@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an escape room or enquire about corporate and group events at The Vaultroom.">
+    <title>Bookings & Groups | The Vaultroom</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/form.js" defer></script>
+    <script src="js/faq.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo">THE <span>VAULTROOM</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Our Rooms</a></li>
+                <li><a href="booking.html" aria-current="page">Bookings & Groups</a></li>
+            </ul>
+            <a href="rooms.html" class="nav-cta">Explore Rooms</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">MAKE IT AN EXPERIENCE</p>
+                <h1>Plan your escape.</h1>
+                <p>Whether it is a night out with friends, a birthday celebration or a corporate team event, your next adventure starts here.</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="experience-grid" style="margin-bottom: 65px;">
+                    <article class="experience-card">
+                        <span class="experience-number">01</span>
+                        <h3>Friends & Family</h3>
+                        <p>Bring your friends and family together for a challenge full of puzzles, surprises and shared memories.</p>
+                    </article>
+
+                    <article class="experience-card">
+                        <span class="experience-number">02</span>
+                        <h3>Birthday Events</h3>
+                        <p>Make your special occasion different with an immersive escape room adventure.</p>
+                    </article>
+
+                    <article class="experience-card">
+                        <span class="experience-number">03</span>
+                        <h3>Corporate Teams</h3>
+                        <p>Build communication, teamwork and problem-solving skills with a memorable group experience.</p>
+                    </article>
+                </div>
+
+                <div class="intro-grid" style="align-items: start;">
+                    <div>
+                        <p class="eyebrow">GROUPS & CORPORATE EVENTS</p>
+                        <h2>Better together.<br><span>Stronger as a team.</span></h2>
+                        <p style="color: var(--muted); margin-top: 20px;">
+                            Give your team a chance to step away from the usual routine.
+                            Our escape room challenges encourage communication,
+                            collaboration and creative thinking.
+                        </p>
+
+                        <div style="margin-top: 30px;">
+                            <h3 style="font-family: 'Playfair Display', serif; margin-bottom: 12px;">Planning a group visit?</h3>
+                            <p style="color: var(--muted);">
+                                Tell us your preferred date, group size and requirements.
+                                We will help you explore suitable room options.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <p class="eyebrow">SEND AN ENQUIRY</p>
+                        <h2>Let's plan your visit.</h2>
+
+                        <form id="enquiry-form" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="name">Your name *</label>
+                                    <input type="text" id="name" name="name" required minlength="2" maxlength="60" autocomplete="name">
+                                    <span class="form-error" id="name-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email address *</label>
+                                    <input type="email" id="email" name="email" required autocomplete="email">
+                                    <span class="form-error" id="email-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone number</label>
+                                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                                    <span class="form-error" id="phone-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="event-type">Enquiry type *</label>
+                                    <select id="event-type" name="event-type" required>
+                                        <option value="">Choose an option</option>
+                                        <option value="Friends and family">Friends and family</option>
+                                        <option value="Birthday">Birthday</option>
+                                        <option value="Corporate event">Corporate event</option>
+                                        <option value="Other group event">Other group event</option>
+                                    </select>
+                                    <span class="form-error" id="event-type-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="preferred-date">Preferred date *</label>
+                                    <input type="date" id="preferred-date" name="preferred-date" required>
+                                    <span class="form-error" id="preferred-date-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="group-size">Group size *</label>
+                                    <input type="number" id="group-size" name="group-size" min="2" max="24" required>
+                                    <span class="form-error" id="group-size-error"></span>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="room-choice">Preferred room</label>
+                                    <select id="room-choice" name="room-choice">
+                                        <option value="">Choose a room later</option>
+                                    </select>
+                                    <span class="form-help">Room choices will be loaded from our room list.</span>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="message">Additional information</label>
+                                    <textarea id="message" name="message" maxlength="500" placeholder="Tell us about your event or any special requirements."></textarea>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+                                </div>
+                            </div>
+
+                            <div id="form-feedback" class="form-message" role="status" aria-live="polite" hidden></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="experience-section section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">NEED TO KNOW</p>
+                    <h2>Frequently asked questions.</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            What is an escape room?
+                        </button>
+                        <div class="faq-answer" hidden>
+                            An escape room is an interactive experience where a team solves puzzles, discovers clues and completes a mission within a set time.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            How many people can play?
+                        </button>
+                        <div class="faq-answer" hidden>
+                            Room capacities vary. Check each room's details on our Rooms page before planning your visit.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            Can we arrange a corporate event?
+                        </button>
+                        <div class="faq-answer" hidden>
+                            Yes. Use the enquiry form and select Corporate event to tell us about your team and preferred date.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            What happens if our group is larger than a room's capacity?
+                        </button>
+                        <div class="faq-answer" hidden>
+                            Larger groups may be split across multiple rooms. Mention your group size in the enquiry form so suitable arrangements can be discussed.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">THE <span>VAULTROOM</span></a>
+            <p>Think together. Work together. Escape together.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Our Rooms</a>
+                <a href="booking.html">Bookings & Groups</a>
+            </div>
+            <p class="copyright">© 2026 The Vaultroom. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

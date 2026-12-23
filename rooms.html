@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore escape room challenges at The Vaultroom in Newbridge.">
+    <title>Our Rooms | The Vaultroom</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/rooms.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo">THE <span>VAULTROOM</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html" aria-current="page">Our Rooms</a></li>
+                <li><a href="booking.html">Bookings & Groups</a></li>
+            </ul>
+            <a href="booking.html" class="nav-cta">Make an Enquiry</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">CHOOSE YOUR CHALLENGE</p>
+                <h1>Find your escape.</h1>
+                <p>Ten unique adventures. Different worlds. One unforgettable experience. Which room will your team conquer?</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="panel" style="margin-bottom: 30px;">
+                    <h2>Room Finder</h2>
+                    <p style="color: var(--muted); margin-bottom: 20px;">Filter the rooms to find the right challenge for your team.</p>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="difficulty-filter">Difficulty</label>
+                            <select id="difficulty-filter">
+                                <option value="all">All difficulties</option>
+                                <option value="Easy">Easy</option>
+                                <option value="Medium">Medium</option>
+                                <option value="Hard">Hard</option>
+                                <option value="Expert">Expert</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="theme-filter">Theme</label>
+                            <select id="theme-filter">
+                                <option value="all">All themes</option>
+                                <option value="Horror">Horror</option>
+                                <option value="Heist & Thriller">Heist & Thriller</option>
+                                <option value="Historical Adventure">Historical Adventure</option>
+                                <option value="Sci-Fi & Fantasy">Sci-Fi & Fantasy</option>
+                                <option value="Mystery">Mystery</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sort-rooms">Sort rooms</label>
+                            <select id="sort-rooms">
+                                <option value="default">Recommended order</option>
+                                <option value="price-low">Price: low to high</option>
+                                <option value="price-high">Price: high to low</option>
+                                <option value="difficulty">Difficulty</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="group-size">Group size</label>
+                            <input id="group-size" type="number" min="2" max="24" placeholder="Number of players">
+                        </div>
+                    </div>
+
+                    <label style="display: inline-flex; gap: 10px; align-items: center; margin-top: 20px;">
+                        <input type="checkbox" id="available-filter">
+                        Show available rooms only
+                    </label>
+                </div>
+
+                <p id="room-count" aria-live="polite" style="color: var(--accent); margin-bottom: 20px;">Loading rooms...</p>
+
+                <div id="room-status" class="panel" role="status">
+                    Loading our escape rooms. Please wait...
+                </div>
+
+                <div id="rooms-grid" class="experience-grid" aria-label="Escape rooms"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">THE <span>VAULTROOM</span></a>
+            <p>Think together. Work together. Escape together.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Our Rooms</a>
+                <a href="booking.html">Bookings & Groups</a>
+            </div>
+            <p class="copyright">© 2026 The Vaultroom. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
